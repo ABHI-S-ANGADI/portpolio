@@ -1,0 +1,12 @@
+body{
+    background-color: darkcyan;
+}
+h1{
+    color: brown;
+    font-family:fantasy;
+    font-style: initial;
+    background-color: rgb(69 164 181);
+    border-radius: 5px;
+    padding: 10px;
+    color: #fff;
+}
